@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osaka | Gastronomía Japonesa Premium — Lima, Perú</title>
+    <meta name="description" content="Osaka Restaurant: La experiencia más sublime de la gastronomía japonesa en San Isidro, Lima. Sushi de autor, cortes Wagyu y cocina Nikkei de alta gama.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Osaka | Gastronomía Japonesa Premium en Lima">
+    <meta property="og:description" content="Sushi de autor, Wagyu a la Robata y cocina Nikkei en el corazón de San Isidro, Lima.">
+    <meta property="og:type" content="website">
+
+    <!-- Elegant Japanese SVG Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0a'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23d4af37' stroke-width='1.5'/%3E%3Ctext x='32' y='41' font-family='serif' font-size='24' font-weight='bold' fill='%23d4af37' text-anchor='middle'%3E大%3C/text%3E%3C/svg%3E">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif+JP:wght@300;400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#inicio" class="logo" id="header-logo">
+                <span class="logo-kanji">大</span>
+                OSAKA
+            </a>
+            <nav class="nav-menu" id="nav-menu" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="#inicio"       class="nav-link active" id="link-inicio">Inicio</a></li>
+                    <li><a href="#experiencia"  class="nav-link" id="link-experiencia">Experiencia</a></li>
+                    <li><a href="#menu"         class="nav-link" id="link-menu">Menú</a></li>
+                    <li><a href="#chef"         class="nav-link" id="link-chef">Chef</a></li>
+                    <li><a href="#resenas"      class="nav-link" id="link-resenas">Reseñas</a></li>
+                    <li><a href="#contacto"     class="nav-link" id="link-contacto">Contacto</a></li>
+                </ul>
+                <div class="mobile-nav-footer">
+                    <a href="https://wa.me/51987654321?text=Hola%20Osaka%2C%20quiero%20reservar" target="_blank" rel="noopener" class="btn-primary" style="width:100%;justify-content:center">
+                        Reservar por WhatsApp
+                    </a>
+                </div>
+            </nav>
+            <!-- Mobile nav backdrop -->
+            <div class="nav-backdrop" id="nav-backdrop"></div>
+            <div class="nav-actions">
+                <a href="https://wa.me/51987654321?text=Hola%20Osaka%2C%20quiero%20reservar%20una%20mesa" target="_blank" rel="noopener" class="btn-whatsapp" id="btn-wa">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    Reservar
+                </a>
+                <button class="btn-reservation" id="btn-open-reserve-nav">Reservar Mesa</button>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero-section" id="inicio">
+        <div class="hero-bg">
+            <!-- WebP: Real chef sushi scene -->
+            <picture>
+                <source srcset="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fm=webp&fit=crop&w=1920&q=85" type="image/webp">
+                <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1920&q=85"
+                     alt="Chef japonés preparando sushi fresco en Osaka Lima"
+                     class="zoom-bg-image" loading="eager">
+            </picture>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-label">大阪 · San Isidro, Lima · Perú</span>
+            <h1 class="hero-title">El Alma de la<br><span class="text-gradient">Gastronomía Japonesa</span></h1>
+            <p class="hero-description">
+                Sushi de autor, cortes Wagyu y fusión Nikkei en el corazón de San Isidro. Una experiencia que honra la tradición japonesa en Lima.
+            </p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn-primary" id="hero-btn-menu">Explorar la Carta</a>
+                <button class="btn-ghost" id="btn-open-reserve-hero">Reservar Mesa</button>
+            </div>
+            <div class="hero-badges">
+                <div class="hero-badge"><span class="badge-icon">🍣</span><span>Sushi de Autor</span></div>
+                <div class="hero-badge"><span class="badge-icon">🥩</span><span>Wagyu Robata</span></div>
+                <div class="hero-badge"><span class="badge-icon">🍶</span><span>Sake Premium</span></div>
+            </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+            <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+            <span class="scroll-text">Descubre</span>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE / ABOUT -->
+    <section class="experience-section" id="experiencia">
+        <div class="container">
+            <div class="exp-grid">
+                <div class="experience-content">
+                    <span class="section-tag">Filosofía Osaka · Lima</span>
+                    <h2 class="section-title">Tradición Japonesa,<br>Alma Limeña</h2>
+                    <p class="section-text">
+                        En Osaka combinamos la disciplina culinaria milenaria del Japón con la riqueza de insumos peruanos de primer nivel. Nuestro itamae selecciona cada día el mejor pescado del Mercado de Villa María del Triunfo, cortado con técnica tobi-kiri en el momento exacto.
+                    </p>
+                    <p class="section-text">
+                        Ubicados en San Isidro, el corazón gastronómico de Lima, ofrecemos un ambiente íntimo donde cada mesa vive una experiencia privada, atendida con omotenashi — la hospitalidad absoluta japonesa.
+                    </p>
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <span class="stat-num">8+</span>
+                            <span class="stat-label">Años en Lima</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">100%</span>
+                            <span class="stat-label">Pesca del Día</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">4.9★</span>
+                            <span class="stat-label">Google Maps</span>
+                        </div>
+                    </div>
+                    <div class="location-tag">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        Av. Javier Prado Oeste 1234, San Isidro / Sucursal: Av. El Polo 670, Surco
+                    </div>
+                </div>
+                <div class="experience-visual">
+                    <div class="gallery-layout">
+                        <div class="gallery-main">
+                            <!-- WebP gallery images -->
+                            <picture>
+                                <source srcset="https://images.unsplash.com/photo-1540914124281-342587941389?auto=format&fm=webp&fit=crop&w=900&q=85" type="image/webp">
+                                <img src="https://images.unsplash.com/photo-1540914124281-342587941389?auto=format&fit=crop&w=900&q=85" alt="Interior del restaurante Osaka en Lima" loading="lazy">
+                            </picture>
+                        </div>
+                        <div class="gallery-side">
+                            <picture>
+                                <source srcset="https://images.unsplash.com/photo-1617196034183-421b4040ed20?auto=format&fm=webp&fit=crop&w=500&q=85" type="image/webp">
+                                <img src="https://images.unsplash.com/photo-1617196034183-421b4040ed20?auto=format&fit=crop&w=500&q=85" alt="Platos de sushi y nigiri frescos" loading="lazy">
+                            </picture>
+                            <picture>
+                                <source srcset="https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?auto=format&fm=webp&fit=crop&w=500&q=85" type="image/webp">
+                                <img src="https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?auto=format&fit=crop&w=500&q=85" alt="Comensales disfrutando en Osaka Lima" loading="lazy">
+                            </picture>
+                        </div>
+                        <div class="gallery-badge">
+                            <span class="gb-kanji">一流</span>
+                            <span class="gb-text">Primera Clase</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="menu-header">
+                <span class="section-tag">Propuesta Gastronómica</span>
+                <h2 class="section-title text-center">La Carta de Osaka</h2>
+                <p class="section-subtitle text-center">Toca cualquier plato para descubrir sus ingredientes y secretos de preparación.</p>
+                <!-- Scrollable filter bar on mobile -->
+                <div class="menu-filters-wrap">
+                    <div class="menu-filters" id="menu-filters">
+                        <button class="filter-btn active" data-filter="all"    id="filter-all">Todo</button>
+                        <button class="filter-btn" data-filter="sushi"         id="filter-sushi">Sushi &amp; Rolls</button>
+                        <button class="filter-btn" data-filter="nikkei"        id="filter-nikkei">Nikkei</button>
+                        <button class="filter-btn" data-filter="robata"        id="filter-robata">Robata &amp; Wagyu</button>
+                        <button class="filter-btn" data-filter="drinks"        id="filter-drinks">Sake &amp; Bebidas</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-grid" id="menu-grid">
+
+                <!-- CARD 1: Maki Roll Imperial (WebP) -->
+                <article class="menu-card" data-category="sushi"
+                    data-dish="Maki Roll Imperial"
+                    data-price="S/. 52"
+                    data-desc="Nuestro roll insignia, creado por el Chef Sato con langostino al panko y salmón fresco de temporada."
+                    data-tag="Especialidad"
+                    data-img="https://images.unsplash.com/photo-1562802378-063ec186a863?auto=format&fm=webp&fit=crop&w=900&q=85"
+                    data-ingredients="Langostino al panko|Palta cremosa|Salmón fresco|Cream cheese Osaka|Salsa maracuyá picante|Huevas de masago|Cebollino japonés"
+                    data-prep="Nuestro chef sella el langostino en tempura de masa ligera, arma el roll con nori tostado al momento y lo corona con láminas de salmón flameadas al soplete.">
+                    <div class="menu-card-img">
+                        <picture>
+                            <source srcset="https://images.unsplash.com/photo-1562802378-063ec186a863?auto=format&fm=webp&fit=crop&w=700&q=80" type="image/webp">
+                            <img src="https://images.unsplash.com/photo-1562802378-063ec186a863?auto=format&fit=crop&w=700&q=80" alt="Maki Roll Imperial Osaka" loading="lazy">
+                        </picture>
+                        <span class="mc-tag">Especialidad</span>
+                        <div class="mc-hover-hint">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                            Ver ingredientes
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="mc-row">
+                            <h3>Maki Roll Imperial</h3>
+                            <span class="menu-price">S/. 52</span>
+                        </div>
+                        <p class="menu-desc">Langostino al panko, palta, salmón flameado, salsa maracuyá picante y masago.</p>
+                    </div>
+                </article>
+
+                <!-- CARD 2: Nigiri Premium (WebP) -->
+                <article class="menu-card" data-category="sushi"
+                    data-dish="Nigiri Premium 8 piezas"
+                    data-price="S/. 68"
+                    data-desc="Ocho niguiris de selección diaria con los mejores cortes de temporada, presentados en bandeja de cedro."
+                    data-tag="Chef's Choice"
+                    data-img="images/nigiri_premium.webp"
+                    data-ingredients="Salmón fresco (2 pzs)|Atún de aleta amarilla (2 pzs)|Hamachi / Cola amarilla (2 pzs)|Tiradito de pez espada (1 pz)|Ebi / Langostino dulce (1 pz)|Arroz de sushi Koshihikari|Wasabi de raíz fresca|Jengibre encurtido artesanal"
+                    data-prep="Cada pieza es moldeada a mano por el itamae con presión exacta para lograr la densidad ideal del nigiri, coronada con una pincelada de salsa nikiri de la casa.">
+                    <div class="menu-card-img">
+                        <picture>
+                            <source srcset="images/nigiri_premium.webp" type="image/webp">
+                            <img src="images/nigiri_premium.webp" alt="Nigiri Premium Osaka Lima" loading="lazy">
+                        </picture>
+                        <span class="mc-tag">Chef's Choice</span>
+                        <div class="mc-hover-hint">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                            Ver ingredientes
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="mc-row">
+                            <h3>Nigiri Premium <small>8 pzs</small></h3>
+                            <span class="menu-price">S/. 68</span>
+                        </div>
+                        <p class="menu-desc">Selección del chef: salmón, atún, hamachi, ebi y más. Arroz Koshihikari.</p>
+                    </div>
+                </article>
+
+                <!-- CARD 3: Sashimi Moriawase (WebP) -->
+                <article class="menu-card" data-category="sushi"
+                    data-dish="Sashimi Moriawase"
+                    data-price="S/. 89"
+                    data-desc="Variedad de 15 cortes de pescado del día seleccionados por el chef, abanicados sobre hielo en bandeja lacada."
+                    data-tag="Destacado"
+                    data-img="https://images.unsplash.com/photo-1559410545-0bdcd187e0a6?auto=format&fm=webp&fit=crop&w=900&q=85"
+                    data-ingredients="Salmón atlántico fresco (3 cortes)|Atún bluefin importado (3 cortes)|Hamachi / Pez limón (3 cortes)|Lenguado del Pacífico (3 cortes)|Pulpo cocido con dashi (3 cortes)|Salsa ponzu de yuzu|Wasabi de raíz recién rallado|Jengibre encurtido en casa"
+                    data-prep="Cortes realizados con yanagiba, el cuchillo de sashimi de 30 cm forjado por el maestro artesano Sakai. Cada pieza se corta en un solo movimiento para preservar las fibras del pescado.">
+                    <div class="menu-card-img">
+                        <picture>
+                            <source srcset="https://images.unsplash.com/photo-1559410545-0bdcd187e0a6?auto=format&fm=webp&fit=crop&w=700&q=80" type="image/webp">
+                            <img src="https://images.unsplash.com/photo-1559410545-0bdcd187e0a6?auto=format&fit=crop&w=700&q=80" alt="Sashimi Moriawase Osaka Lima" loading="lazy">
+                        </picture>
+                        <span class="mc-tag">Destacado</span>
+                        <div class="mc-hover-hint">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                            Ver ingredientes
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="mc-row">
+                            <h3>Sashimi Moriawase <small>15 pzs</small></h3>
+                            <span class="menu-price">S/. 89</span>
+                        </div>
+                        <p class="menu-desc">15 cortes del chef sobre hielo: salmón, atún, hamachi, lenguado y pulpo.</p>
+                    </div>
+                </article>
+
+                <!-- CARD 4: Wagyu A5 (WebP) -->
+                <article class="menu-card" data-category="robata"
+                    data-dish="Wagyu A5 a la Robata"
+                    data-price="S/. 185"
+                    data-desc="Corte Wagyu A5 importado de Miyazaki, Japón. La más alta clasificación de marmoleado, sellado sobre carbón binchotan."
+                    data-tag="Premium"
+                    data-img="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fm=webp&fit=crop&w=900&q=85"
+                    data-ingredients="Wagyu A5 Miyazaki 250g|Sal negra del Himalaya|Pimienta Sansho japonesa|Mantequilla trufada de Périgord|Salsa tare de la casa (soja, mirin, sake)|Daikon rallado al yuzu|Shiso verde fresco|Wasabi de raíz fresca"
+                    data-prep="El Wagyu A5 reposa 2h a temperatura ambiente. Se sella 90 segundos por lado sobre binchotan a 700°C para crear la costra perfecta. Reposo final en mantequilla trufada durante 3 minutos.">
+                    <div class="menu-card-img">
+                        <picture>
+                            <source srcset="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fm=webp&fit=crop&w=700&q=80" type="image/webp">
+                            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=700&q=80" alt="Wagyu A5 a la Robata Osaka" loading="lazy">
+                        </picture>
+                        <span class="mc-tag">Premium</span>
+                        <div class="mc-hover-hint">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                            Ver ingredientes
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="mc-row">
+                            <h3>Wagyu A5 a la Robata</h3>
+                            <span class="menu-price">S/. 185</span>
+                        </div>
+                        <p class="menu-desc">Miyazaki A5, sellado en binchotan. Sal del Himalaya, mantequilla trufada y tare.</p>
+                    </div>
+                </article>
+
+                <!-- CARD 5: Tiradito Nikkei (WebP) -->
+                <article class="menu-card" data-category="nikkei"
+                    data-dish="Tiradito Nikkei Osaka"
+                    data-price="S/. 58"
+                    data-desc="La fusión perfecta entre el ceviche peruano y el sashimi japonés. Un plato emblema de la cocina nikkei de autor."
+                    data-tag="Fusión"
+                    data-img="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fm=webp&fit=crop&w=900&q=85"
+                    data-ingredients="Lenguado fresco del Pacífico|Leche de tigre yuzu-ají amarillo|Aceite de sésamo tostado|Maracuyá fresco|Chalaquita criolla|Algas wakame hidratadas|Semillas de sésamo negro|Crocante de quinua serrana|Jengibre fresco rallado"
+                    data-prep="El lenguado se corta en láminas sashimi-style y se marina 4 minutos exactos en la leche de tigre de yuzu y ají amarillo para no 'cocer' en exceso el pescado. Se emplata al momento.">
+                    <div class="menu-card-img">
+                        <picture>
+                            <source srcset="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fm=webp&fit=crop&w=700&q=80" type="image/webp">
+                            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=80" alt="Tiradito Nikkei Osaka Lima" loading="lazy">
+                        </picture>
+                        <span class="mc-tag">Fusión</span>
+                        <div class="mc-hover-hint">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                            Ver ingredientes
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="mc-row">
+                            <h3>Tiradito Nikkei Osaka</h3>
+                            <span class="menu-price">S/. 58</span>
+                        </div>
+                        <p class="menu-desc">Lenguado fresco, leche de tigre al yuzu, aceite sésamo, wakame y quinua crocante.</p>
+                    </div>
+                </article>
+
+                <!-- CARD 6: Tonkotsu Ramen (WebP) -->
+                <article class="menu-card" data-category="nikkei"
+                    data-dish="Tonkotsu Ramen Osaka"
+                    data-price="S/. 48"
+                    data-desc="Caldo de cerdo cocido 18 horas, cargado de colágeno y umami profundo. El comfort food japonés en su máxima expresión."
+                    data-tag="Signature"
+                    data-img="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?auto=format&fm=webp&fit=crop&w=900&q=85"
+                    data-ingredients="Caldo tonkotsu 18h (costillar de cerdo)|Fideos ramen Sun Noodle artesanal|Chashu de panceta sellada y braseada|Huevo onsen marinado en soja|Bambú menma encurtido|Nori tostado fresco|Aceite de cebollino japonés|Pasta de miso rojo blanco|Aceite de ajo negro fermentado"
+                    data-prep="El caldo se prepara 18 horas con fuego suave. El chashu se brasea 3 horas en tare y se flamea al momento. El huevo onsen se marina 24h para lograr la yema color ámbar.">
+                    <div class="menu-card-img">
+                        <picture>
+                            <source srcset="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?auto=format&fm=webp&fit=crop&w=700&q=80" type="image/webp">
+                            <img src="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?auto=format&fit=crop&w=700&q=80" alt="Tonkotsu Ramen Osaka Lima" loading="lazy">
+                        </picture>
+                        <span class="mc-tag">Signature</span>
+                        <div class="mc-hover-hint">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                            Ver ingredientes
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="mc-row">
+                            <h3>Tonkotsu Ramen</h3>
+                            <span class="menu-price">S/. 48</span>
+                        </div>
+                        <p class="menu-desc">Caldo 18h, fideos artesanales, chashu braseado, huevo onsen y aceite de ajo negro.</p>
+                    </div>
+                </article>
+
+                <!-- CARD 7: Sake (WebP) -->
+                <article class="menu-card" data-category="drinks"
+                    data-dish="Sake Junmai Daiginjo"
+                    data-price="S/. 45"
+                    data-desc="La cumbre del sake japonés. Copa seleccionada de nuestra colección de más de 20 sakes importados directamente de bodegas de Niigata y Kyoto."
+                    data-tag="Premium"
+                    data-img="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fm=webp&fit=crop&w=900&q=85"
+                    data-ingredients="Sake Junmai Daiginjo (copa 90ml)|Arroz Yamadanishiki pulido al 35%|Agua de manantial Niigata|Koji-kin (fermento de arroz)|Sin azúcares añadidos|Temperatura de servicio: 8-10°C|Copa Riedel especial sake"
+                    data-prep="Servido en copa Riedel de cristal de borosilicato a 9°C exactos. Nuestro sommelier de sake sugiere maridajes específicos para cada plato de la carta.">
+                    <div class="menu-card-img">
+                        <picture>
+                            <source srcset="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fm=webp&fit=crop&w=700&q=80" type="image/webp">
+                            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80" alt="Sake Junmai Daiginjo Osaka" loading="lazy">
+                        </picture>
+                        <span class="mc-tag">Premium</span>
+                        <div class="mc-hover-hint">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                            Ver ingredientes
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="mc-row">
+                            <h3>Sake Junmai Daiginjo</h3>
+                            <span class="menu-price">S/. 45</span>
+                        </div>
+                        <p class="menu-desc">Selección premium importada de Niigata. Servido a 9°C en copa Riedel.</p>
+                    </div>
+                </article>
+
+                <!-- CARD 8: Yakitori (WebP) -->
+                <article class="menu-card" data-category="robata"
+                    data-dish="Yakitori Robata Omakase"
+                    data-price="S/. 72"
+                    data-desc="6 pinchos de pollo de corral seleccionados a mano, marinados en tare de la casa y asados sobre carbón binchotan japonés."
+                    data-tag="Popular"
+                    data-img="https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fm=webp&fit=crop&w=900&q=85"
+                    data-ingredients="Muslo de pollo de corral (6 pinchos)|Tare Osaka (soja, mirin, sake, azúcar morena)|Carbón binchotan japonés|Sal marina de Okinawa|Cebollino japonés (negima)|Pimienta Sansho molida|Shishito (pimiento japonés asado)"
+                    data-prep="Los pinchos se marinan 4h en tare. Se asan 8-10 minutos sobre binchotan, girando cada 90 segundos y barnizando con tare 4 veces para lograr el lacado perfecto.">
+                    <div class="menu-card-img">
+                        <picture>
+                            <source srcset="https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fm=webp&fit=crop&w=700&q=80" type="image/webp">
+                            <img src="https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=700&q=80" alt="Yakitori Robata Osaka Lima" loading="lazy">
+                        </picture>
+                        <span class="mc-tag">Popular</span>
+                        <div class="mc-hover-hint">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                            Ver ingredientes
+                        </div>
+                    </div>
+                    <div class="menu-card-info">
+                        <div class="mc-row">
+                            <h3>Yakitori Robata <small>6 pinchos</small></h3>
+                            <span class="menu-price">S/. 72</span>
+                        </div>
+                        <p class="menu-desc">Pollo de corral, tare de la casa, binchotan japonés y pimienta Sansho.</p>
+                    </div>
+                </article>
+
+            </div><!-- /menu-grid -->
+        </div>
+    </section>
+
+    <!-- CHEF SECTION -->
+    <section class="chef-section" id="chef">
+        <div class="chef-bg-layer"></div>
+        <div class="container">
+            <div class="chef-grid">
+                <div class="chef-visual">
+                    <div class="chef-img-frame">
+                        <!-- WebP chef image -->
+                        <picture>
+                            <source srcset="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?auto=format&fm=webp&fit=crop&w=700&q=85" type="image/webp">
+                            <img src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?auto=format&fit=crop&w=700&q=85" alt="Chef Kenji Sato — Itamae Principal de Osaka Lima" loading="lazy">
+                        </picture>
+                        <div class="chef-tag">
+                            <span class="ct-num">15+</span>
+                            <span class="ct-label">Años de<br>Maestría</span>
+                        </div>
+                    </div>
+                    <div class="chef-quote-card">
+                        <span class="cq-kanji">匠</span>
+                        <p>"El respeto al ingrediente es el primer paso en la cocina japonesa."</p>
+                    </div>
+                </div>
+                <div class="chef-content">
+                    <span class="section-tag">Nuestra Cocina</span>
+                    <h2 class="section-title">El Arte del Itamae</h2>
+                    <p class="section-text">
+                        Kenji Sato formó sus primeros 8 años en Nishiki-ya, Osaka, Japón, antes de establecerse en Lima para crear una propuesta única que funde la pureza japonesa con la exuberancia de los sabores peruanos.
+                    </p>
+                    <p class="section-text">
+                        Cada mañana selecciona personalmente el pescado en el mercado, evalúa la textura, el color y el aroma para garantizar que solo los mejores cortes lleguen a la barra. Esta es la filosofía <em>shokunin</em>: artesanía en cada detalle.
+                    </p>
+                    <div class="chef-certs">
+                        <div class="cert"><span class="cert-dot"></span><span>Certificado en Técnica Edomae, Tokio</span></div>
+                        <div class="cert"><span class="cert-dot"></span><span>Selección diaria de pescado fresco local</span></div>
+                        <div class="cert"><span class="cert-dot"></span><span>Sommelier de Sake — Sake Service Institute</span></div>
+                        <div class="cert"><span class="cert-dot"></span><span>Reconocimiento Lima Gourmand 2023 &amp; 2024</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================================
+         TESTIMONIOS / RESEÑAS
+    ============================================= -->
+    <section class="reviews-section" id="resenas">
+        <div class="container">
+            <div class="reviews-header">
+                <span class="section-tag">Lo Que Dicen Nuestros Comensales</span>
+                <h2 class="section-title text-center">Experiencias Reales</h2>
+                <div class="reviews-rating-bar">
+                    <span class="rating-stars">★★★★★</span>
+                    <span class="rating-score">4.9 / 5</span>
+                    <span class="rating-count">Basado en 847 reseñas · Google Maps</span>
+                </div>
+            </div>
+            <div class="reviews-grid" id="reviews-grid">
+
+                <!-- REVIEW 1 -->
+                <article class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <picture>
+                                <source srcset="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fm=webp&fit=crop&w=80&h=80&q=80" type="image/webp">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&h=80&q=80" alt="Valeria R." loading="lazy">
+                            </picture>
+                        </div>
+                        <div class="review-meta">
+                            <strong>Valeria Rodríguez</strong>
+                            <span>San Isidro, Lima</span>
+                            <div class="review-stars">★★★★★</div>
+                        </div>
+                        <span class="review-source">Google</span>
+                    </div>
+                    <blockquote class="review-text">
+                        "El Wagyu A5 a la Robata fue una experiencia transformadora. La carne se deshace en la boca y la presentación es impecable. Sin duda el mejor restaurante japonés de Lima. ¡Ya reservé para volver con toda la familia!"
+                    </blockquote>
+                    <div class="review-dish">
+                        <span class="rd-icon">🥩</span>
+                        <span>Wagyu A5 · Mesa para 2</span>
+                    </div>
+                </article>
+
+                <!-- REVIEW 2 -->
+                <article class="review-card review-card--featured">
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <picture>
+                                <source srcset="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fm=webp&fit=crop&w=80&h=80&q=80" type="image/webp">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=80&h=80&q=80" alt="Diego M." loading="lazy">
+                            </picture>
+                        </div>
+                        <div class="review-meta">
+                            <strong>Diego Martínez</strong>
+                            <span>Surco, Lima</span>
+                            <div class="review-stars">★★★★★</div>
+                        </div>
+                        <span class="review-source review-source--featured">Destacada</span>
+                    </div>
+                    <blockquote class="review-text">
+                        "Celebré mi aniversario aquí y fue mágico. El Omakase del Chef Sato superó todas las expectativas: cada plato cuenta una historia. El Sashimi Moriawase fue arte puro, y el sake maridado perfectamente con cada tiempo. Un 10/10."
+                    </blockquote>
+                    <div class="review-dish">
+                        <span class="rd-icon">🍣</span>
+                        <span>Omakase · Aniversario · Sake Maridaje</span>
+                    </div>
+                </article>
+
+                <!-- REVIEW 3 -->
+                <article class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <picture>
+                                <source srcset="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fm=webp&fit=crop&w=80&h=80&q=80" type="image/webp">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=80&h=80&q=80" alt="Camila S." loading="lazy">
+                            </picture>
+                        </div>
+                        <div class="review-meta">
+                            <strong>Camila Solís</strong>
+                            <span>Miraflores, Lima</span>
+                            <div class="review-stars">★★★★★</div>
+                        </div>
+                        <span class="review-source">Google</span>
+                    </div>
+                    <blockquote class="review-text">
+                        "El Tiradito Nikkei es simplemente extraordinario — la fusión japonés-peruano hecha perfección. El ambiente es íntimo y elegante, el servicio es atención pura. ¡Osaka es único en Lima!"
+                    </blockquote>
+                    <div class="review-dish">
+                        <span class="rd-icon">🐟</span>
+                        <span>Tiradito Nikkei · Maki Roll Imperial</span>
+                    </div>
+                </article>
+
+                <!-- REVIEW 4 -->
+                <article class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <picture>
+                                <source srcset="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fm=webp&fit=crop&w=80&h=80&q=80" type="image/webp">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=80&h=80&q=80" alt="Ricardo P." loading="lazy">
+                            </picture>
+                        </div>
+                        <div class="review-meta">
+                            <strong>Ricardo Paredes</strong>
+                            <span>San Borja, Lima</span>
+                            <div class="review-stars">★★★★★</div>
+                        </div>
+                        <span class="review-source">TripAdvisor</span>
+                    </div>
+                    <blockquote class="review-text">
+                        "Vine desde Japón a Lima y encontré en Osaka la autenticidad que esperaba. El Tonkotsu Ramen rivaliza con los mejores de Tokio. El Chef Sato domina las técnicas tradicionales a la perfección."
+                    </blockquote>
+                    <div class="review-dish">
+                        <span class="rd-icon">🍜</span>
+                        <span>Tonkotsu Ramen · Nigiri Premium</span>
+                    </div>
+                </article>
+
+                <!-- REVIEW 5 -->
+                <article class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <picture>
+                                <source srcset="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fm=webp&fit=crop&w=80&h=80&q=80" type="image/webp">
+                                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=80&h=80&q=80" alt="Luciana T." loading="lazy">
+                            </picture>
+                        </div>
+                        <div class="review-meta">
+                            <strong>Luciana Torres</strong>
+                            <span>La Molina, Lima</span>
+                            <div class="review-stars">★★★★★</div>
+                        </div>
+                        <span class="review-source">Instagram</span>
+                    </div>
+                    <blockquote class="review-text">
+                        "El Yakitori Robata acompañado de sake frío fue el cierre perfecto de una noche inolvidable. El equipo nos explicó cada plato con pasión y detalle. Osaka tiene alma, y eso es lo que lo hace diferente."
+                    </blockquote>
+                    <div class="review-dish">
+                        <span class="rd-icon">🍢</span>
+                        <span>Yakitori · Sake Junmai Daiginjo</span>
+                    </div>
+                </article>
+
+                <!-- REVIEW 6 -->
+                <article class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <picture>
+                                <source srcset="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fm=webp&fit=crop&w=80&h=80&q=80" type="image/webp">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&h=80&q=80" alt="Andrés F." loading="lazy">
+                            </picture>
+                        </div>
+                        <div class="review-meta">
+                            <strong>Andrés Fuentes</strong>
+                            <span>Surco, Lima</span>
+                            <div class="review-stars">★★★★★</div>
+                        </div>
+                        <span class="review-source">Google</span>
+                    </div>
+                    <blockquote class="review-text">
+                        "Llevé a mis clientes internacionales y quedaron impresionados. Osaka es de las pocas experiencias gastronómicas en Lima que pueden competir con los mejores de Tokio o Nueva York. Una joya de San Isidro."
+                    </blockquote>
+                    <div class="review-dish">
+                        <span class="rd-icon">🌟</span>
+                        <span>Experiencia Completa · Grupo Empresarial</span>
+                    </div>
+                </article>
+
+            </div><!-- /reviews-grid -->
+        </div>
+    </section>
+
+    <!-- CONTACT / FOOTER -->
+    <section class="contact-section" id="contacto">
+        <div class="container">
+            <div class="footer-map" style="margin-bottom: 48px; border-radius: 8px; overflow: hidden; height: 320px; border: 1px solid var(--border); box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                <!-- Mapa Referencial San Isidro Lima -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.3168853744645!2d-77.0396497!3d-12.0904494!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c868ebf03673%3A0xc314b9c1d09e0a0a!2sAv.%20Javier%20Prado%20Oeste%201234%2C%20San%20Isidro%2015073!5e0!3m2!1ses!2spe!4v1700000000000!5m2!1ses!2spe" width="100%" height="100%" style="border:0; filter: invert(90%) hue-rotate(180deg) brightness(85%) contrast(85%);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-kanji">大</span> OSAKA
+                    </div>
+                    <p>Arte culinario japonés en el corazón de San Isidro y Surco, Lima, Perú.</p>
+                    <div class="social-row">
+                        <a href="#" aria-label="Instagram" class="social-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" aria-label="Facebook" class="social-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="https://wa.me/51987654321" aria-label="WhatsApp" class="social-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Horario de Atención</h4>
+                    <ul class="schedule-list">
+                        <li><span>Lunes – Jueves</span><span>12:30 – 23:00</span></li>
+                        <li><span>Viernes – Sábado</span><span>12:30 – 24:00</span></li>
+                        <li><span>Domingo</span><span>12:30 – 18:00</span></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Nuestras Sedes</h4>
+                    <div class="location-item">
+                        <strong>San Isidro (Principal)</strong>
+                        <span>Av. Javier Prado Oeste 1234</span>
+                        <span>Reservas: +51 (1) 421-7890</span>
+                    </div>
+                    <div class="location-item">
+                        <strong>Surco (Sucursal)</strong>
+                        <span>Av. El Polo 670, Santiago de Surco</span>
+                        <span>Reservas: +51 (1) 312-9870</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Osaka Restaurante Japonés · San Isidro &amp; Surco, Lima, Perú · Todos los derechos reservados</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DISH DETAIL OVERLAY -->
+    <div class="dish-overlay" id="dish-overlay" role="dialog" aria-modal="true" aria-label="Detalle del plato">
+        <div class="dish-overlay-bg" id="dish-overlay-bg"></div>
+        <div class="dish-overlay-panel" id="dish-overlay-panel">
+            <button class="dish-close" id="dish-close" aria-label="Cerrar detalle del plato">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <div class="dish-panel-inner">
+                <div class="dish-img-col">
+                    <div class="dish-img-wrapper">
+                        <img id="dish-detail-img" src="" alt="" loading="lazy">
+                        <div class="dish-price-badge" id="dish-price-badge"></div>
+                    </div>
+                    <div class="dish-prep-box">
+                        <h5>Preparación</h5>
+                        <p id="dish-prep-text"></p>
+                    </div>
+                </div>
+                <div class="dish-info-col">
+                    <span class="dish-detail-tag" id="dish-detail-tag"></span>
+                    <h2 class="dish-detail-title" id="dish-detail-title"></h2>
+                    <p class="dish-detail-desc" id="dish-detail-desc"></p>
+                    <div class="ingredients-section">
+                        <h4 class="ing-title">
+                            <span class="ing-icon">◈</span>
+                            Ingredientes
+                        </h4>
+                        <ul class="ingredients-list" id="ingredients-list"></ul>
+                    </div>
+                    <div class="dish-cta-row">
+                        <button class="btn-primary" id="dish-reserve-btn">Reservar para probar</button>
+                        <span class="dish-allergen">¿Alergias? Consulta al mesero.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- RESERVATION MODAL -->
+    <div class="reservation-modal" id="reservation-modal" role="dialog" aria-modal="true">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-wrapper">
+            <button class="modal-close" id="modal-close" aria-label="Cerrar">&times;</button>
+            <div class="modal-body">
+                <div class="modal-header">
+                    <span class="logo-kanji" style="font-size:2rem">大</span>
+                    <h3>Reserva en Osaka</h3>
+                    <p>San Isidro o Surco — asegura tu mesa ahora</p>
+                </div>
+                <form class="reservation-form" id="reservation-form" novalidate>
+                    <div class="form-group">
+                        <label for="booking-name">Nombre Completo</label>
+                        <input type="text" id="booking-name" required placeholder="Ej. Carlos Mendoza" autocomplete="name">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking-email">Correo</label>
+                            <input type="email" id="booking-email" required placeholder="correo@ejemplo.com" autocomplete="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-phone">WhatsApp</label>
+                            <input type="tel" id="booking-phone" required placeholder="987 654 321" autocomplete="tel">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking-sede">Sede</label>
+                            <select id="booking-sede" required>
+                                <option value="" disabled selected>Elige sede</option>
+                                <option value="sanisidro">San Isidro (Principal)</option>
+                                <option value="surco">Surco (Sucursal)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-guests">Personas</label>
+                            <select id="booking-guests" required>
+                                <option value="" disabled selected>Cantidad</option>
+                                <option>1</option><option>2</option><option>3</option>
+                                <option>4</option><option>5</option><option>6</option>
+                                <option>7</option><option>8+</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking-date">Fecha</label>
+                            <input type="date" id="booking-date" required autocomplete="off">
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-time">Hora</label>
+                            <select id="booking-time" required>
+                                <option value="" disabled selected>Hora</option>
+                                <option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option>
+                                <option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option>
+                                <option>21:00</option><option>21:30</option><option>22:00</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="booking-notes">Ocasión especial / alergias</label>
+                        <textarea id="booking-notes" placeholder="Cumpleaños, aniversario, alergia al marisco…"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit" id="btn-submit-reservation">Confirmar Pre-Reserva</button>
+                </form>
+                <div class="success-state" id="success-state">
+                    <div class="success-icon">大</div>
+                    <h4>¡Reserva Enviada!</h4>
+                    <p>Te confirmamos en menos de 15 minutos por WhatsApp y correo.</p>
+                    <button class="btn-primary" id="btn-close-success">Perfecto</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
