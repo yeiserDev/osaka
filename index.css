@@ -277,25 +277,102 @@ picture img { width: 100%; height: 100%; object-fit: cover; }
 .hero-overlay {
     position: absolute; inset: 0; z-index: 1;
     background:
-        radial-gradient(ellipse at 30% 50%, rgba(7,7,7,.2) 0%, rgba(7,7,7,.8) 70%),
-        linear-gradient(to bottom, rgba(7,7,7,.15) 0%, rgba(7,7,7,.97) 100%);
+        radial-gradient(circle at 75% 50%, rgba(212,175,55,0.06) 0%, transparent 60%),
+        linear-gradient(to bottom, rgba(7,7,7,.4) 0%, rgba(7,7,7,.95) 100%);
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    width: 100%;
 }
 
 .hero-content {
-    position: relative; z-index: 2;
-    max-width: 680px;
-    padding: 0 24px 0 10%;
+    max-width: 600px;
+    padding: 0;
 }
 
-.hero-label {
-    font-size: .78rem;
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    animation: float 6s ease-in-out infinite;
+}
+
+.hero-image-wrapper {
+    position: relative;
+    border-radius: 50%;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(212, 175, 55, 0.15);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), inset 0 0 40px rgba(212, 175, 55, 0.03);
+}
+
+.hero-featured-dish {
+    width: 420px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.8);
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero-image-wrapper:hover .hero-featured-dish {
+    transform: scale(1.04) rotate(4deg);
+}
+
+.hero-floating-badge {
+    position: absolute;
+    bottom: 30px;
+    right: -10px;
+    background: var(--gold);
+    color: #000;
+    padding: 14px 22px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 12px 24px rgba(0,0,0,0.6);
+}
+
+.fb-kanji {
+    font-family: var(--font-jp);
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.fb-text {
+    font-size: 0.75rem;
+    font-weight: 800;
     text-transform: uppercase;
-    letter-spacing: 3px;
+    letter-spacing: 1.5px;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0px); }
+}
+
+.hero-label-pill {
+    font-size: .8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
     color: var(--gold);
     font-weight: 700;
-    display: block;
-    margin-bottom: 16px;
-    opacity: .9;
+    display: inline-block;
+    margin-bottom: 20px;
+    background: rgba(212, 175, 55, 0.1);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    padding: 6px 16px;
+    border-radius: 30px;
+    backdrop-filter: blur(4px);
 }
 
 .hero-title {
@@ -1140,7 +1217,7 @@ picture img { width: 100%; height: 100%; object-fit: cover; }
 @media (max-width: 480px) {
     .container { padding: 0 16px; }
 
-    .hero-actions { flex-direction: column; width: 100%; }
+    .hero-actions { flex-direction: column; width: 100%; max-width: 280px; margin: 0 auto; gap: 12px; }
     .hero-actions .btn-primary,
     .hero-actions .btn-ghost { width: 100%; }
     .hero-badges { gap: 8px; }
@@ -1176,5 +1253,27 @@ picture img { width: 100%; height: 100%; object-fit: cover; }
     .logo-kanji { font-size: 1.1rem; }
 }
 
- @ m e d i a   ( m a x - w i d t h :   7 6 8 p x )   {   . f o o t e r - m a p   {   h e i g h t :   2 4 0 p x   ! i m p o r t a n t ;   m a r g i n - b o t t o m :   3 2 p x   ! i m p o r t a n t ;   }   }  
- 
+@media (max-width: 768px) {
+    .footer-map { height: 240px !important; margin-bottom: 32px !important; }
+}
+@media (max-width: 1024px) {
+    .hero-container { grid-template-columns: 1fr; text-align: center; margin-top: 20px; }
+    .hero-content { margin: 0 auto; }
+    .hero-actions, .hero-badges { justify-content: center; }
+    .hero-featured-dish { width: 300px; height: 300px; }
+    .hero-visual { margin-top: 20px; animation: float 6s ease-in-out infinite; }
+    .hero-floating-badge { right: 15%; bottom: 10px; }
+}
+@media (max-width: 768px) {
+    .hero-featured-dish { width: 240px; height: 240px; }
+    .hero-section { height: auto; min-height: 100svh; padding-top: 140px; padding-bottom: 60px; align-items: center; justify-content: center; }
+    .hero-title { font-size: 2.4rem; }
+    .hero-floating-badge { right: 5%; bottom: 10px; padding: 10px 16px; }
+    .fb-kanji { font-size: 1.2rem; }
+    .fb-text { font-size: 0.65rem; }
+}
+@media (max-width: 480px) {
+    .hero-featured-dish { width: 200px; height: 200px; }
+    .hero-title { font-size: 2.1rem; }
+    .hero-floating-badge { right: 0; bottom: 5px; }
+}
